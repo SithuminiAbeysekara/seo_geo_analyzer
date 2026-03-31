@@ -1,0 +1,13 @@
+# config/coverage.yaml
+
+n_synthetic_per_intent: 25
+
+thresholds:
+  strong: 0.7
+  weak: 0.5
+  borderline: 0.35
+
+intent_prompts:
+  transactional: "Generate 25 BUY‑NOW style queries that include words like: buy, purchase, cheap, sale, discount, best price, offer, near me, online store, order."
+  informational: "Generate 25 RESEARCH style questions that include words like: how to choose, which is better, reviews, recommendations, pros and cons, best for, what factors to consider."
+  geo_conversational: "Generate 25 AI‑style assistant questions that start with phrases like: which is good for, what should I use for"
